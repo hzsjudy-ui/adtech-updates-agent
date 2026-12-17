@@ -1,3 +1,3 @@
 # AdTech Updates Digest
 
-Generated: 2026-12-16 12:12 UTC
+Generated: 2026-12-17 07:02 UTC
